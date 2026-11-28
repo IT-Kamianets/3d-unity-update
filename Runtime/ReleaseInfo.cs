@@ -13,6 +13,8 @@ namespace ITKamianets.Engine.Update
 			public string name;
 			public string browser_download_url;
 			public long size;
+			/// <summary>GitHub's checksum of the file, for example <c>sha256:ab12…</c>. Empty on assets uploaded before GitHub added it.</summary>
+			public string digest;
 		}
 
 		public string tag_name;
