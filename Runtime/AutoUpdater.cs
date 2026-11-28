@@ -48,6 +48,8 @@ namespace ITKamianets.Engine.Update
 		/// (for example <c>CN=IT Kamianets</c>). Leave empty only while installers are not signed yet.
 		/// </summary>
 		public string RequiredPublisher = "";
+		/// <summary>How the updater names itself to the GitHub API (it asks for a User-Agent).</summary>
+		public string UserAgent = "ITKP-Updater";
 
 		public UpdateState State { get; private set; } = UpdateState.Idle;
 		public ReleaseInfo Latest { get; private set; }
@@ -87,7 +89,7 @@ namespace ITKamianets.Engine.Update
 			Set(UpdateState.Checking);
 			using (var request = UnityWebRequest.Get("https://api.github.com/repos/" + Repo + "/releases/latest"))
 			{
-				request.SetRequestHeader("User-Agent", "Temnorid-Updater");
+				request.SetRequestHeader("User-Agent", UserAgent);
 				request.SetRequestHeader("Accept", "application/vnd.github+json");
 				request.timeout = Mathf.Max(2, TimeoutSeconds);
 				yield return request.SendWebRequest();
@@ -215,7 +217,7 @@ namespace ITKamianets.Engine.Update
 
 			_download = UnityWebRequest.Get(asset.browser_download_url);
 			_download.downloadHandler = new DownloadHandlerFile(path) { removeFileOnAbort = true };
-			_download.SetRequestHeader("User-Agent", "Temnorid-Updater");
+			_download.SetRequestHeader("User-Agent", UserAgent);
 			var operation = _download.SendWebRequest();
 			var lastBytes = 0UL;
 			var lastProgressAt = Time.unscaledTime;

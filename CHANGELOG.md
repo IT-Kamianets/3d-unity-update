@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0
 
 Fixes from the November 2026 code review:
 
@@ -8,6 +8,8 @@ Fixes from the November 2026 code review:
 - Downloads stop when they stall (`StallSeconds`); `Cancel()` stops one; leaving or destroying the updater aborts it.
 - If the installer cannot be started (some scripting backends), the release page opens.
 - A release that was tried once is not installed again on every start (`CanInstallQuietly`); `1.0.0` is newer than `1.0.0-beta`.
+- `AutoUpdater.UserAgent` (default `ITKP-Updater`) replaces the fixed Temnorid name.
+- Engine dependencies are declared in `package.json`, so a registry resolves the whole tree.
 
 ## 0.1.0
 
