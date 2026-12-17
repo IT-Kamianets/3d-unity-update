@@ -2,6 +2,26 @@
 
 Self-update for Unity games that are released on GitHub: when you publish a new release, players get it by themselves.
 
+### Install
+
+In Unity open Window > Package Manager > + > Add package from git URL and enter the URL with the version tag:
+
+```text
+https://github.com/IT-Kamianets/3d-unity-update.git#v<version>
+```
+
+or add it to `Packages/manifest.json` of the game (pin a tag, never a branch):
+
+```json
+{
+  "dependencies": {
+    "com.itkamianets.3d-unity-update": "https://github.com/IT-Kamianets/3d-unity-update.git#v0.2.0"
+  }
+}
+```
+
+The versions are the tags `v0.2.0`, `v<next>` and so on, listed on the [releases page](https://github.com/IT-Kamianets/3d-unity-update/releases) with their changelog. Unity needs 6000.6 or newer.
+
 ### Logic
 
 `AutoUpdater` is a `MonoBehaviour` you give the game's repository (`WebArtWork/<game>.temnorid.com`).
