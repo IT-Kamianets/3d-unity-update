@@ -1,6 +1,6 @@
 {
   "name": "com.itkamianets.3d-unity-update",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "displayName": "Unity Update",
   "description": "Self-update for games released on GitHub: asks the repository's latest release whether a newer version exists, and on Windows downloads the installer and runs it silently so the player never has to install by hand again. Android and iOS open the release or store page.",
   "unity": "6000.7",
