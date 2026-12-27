@@ -5,7 +5,7 @@ repository for its latest release and, on Windows, downloads the installer, chec
 and iOS open the store or release page. Not to be confused with this repository's own release flow: that one
 releases the package, while `AutoUpdater` updates a game. It depends on no other package of ours; `package.json`
 declares `com.unity.modules.unitywebrequest` and `com.unity.modules.jsonserialize`. Namespace and assembly
-`ITKamianets.Engine.Update` (Runtime); edit-mode tests in `ITKamianets.Engine.Update.Tests`. Unity 6000.6. Version
+`ITKamianets.Engine.Update` (Runtime); edit-mode tests in `ITKamianets.Engine.Update.Tests`. Unity 6000.7. Version
 in `package.json`.
 
 ## Public API by file
@@ -51,7 +51,7 @@ in `package.json`.
 
 CI does not run Unity (no license): C# is not compiled and `Tests/` do not run there. CI checks the changeset,
 `package.json`, the `.meta` pairs and the release step. Compile and run the Test Runner (EditMode and PlayMode)
-in Unity 6000.6 before opening a pull request and say so in it.
+in Unity 6000.7 before opening a pull request and say so in it.
 
 ## Releasing
 
