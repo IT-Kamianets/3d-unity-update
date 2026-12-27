@@ -5,6 +5,12 @@ All notable changes to this package are documented in this file. Since 0.2.0 the
 the new sections by hand. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) and
 the package adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 0.3.0
+
+### Minor Changes
+
+- [#2](https://github.com/IT-Kamianets/3d-unity-update/pull/2) [`541743a`](https://github.com/IT-Kamianets/3d-unity-update/commit/541743a4f90bc8389d032a2b6fd9ec6333269a81) Thanks [@DmytroHoncharUA](https://github.com/DmytroHoncharUA)! - Needs Unity 6000.7 or newer (was 6000.6). The API did not change.
+
 ## 0.2.0
 
 Fixes from the November 2026 code review:
